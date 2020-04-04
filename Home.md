@@ -8,6 +8,12 @@
 **Bonus point** Run the same code without scaling the images, how the accuracy changes?
 
 ### Module1:
+![Screen Shot 2020-04-03 at 8 59 48 PM](https://user-images.githubusercontent.com/22124420/78416949-cb34ec00-75f2-11ea-928b-a8ca659d8f7f.png)
+![Screen Shot 2020-04-03 at 9 00 36 PM](https://user-images.githubusercontent.com/22124420/78416950-cc661900-75f2-11ea-93b0-3aeef1138c21.png)
+![Screen Shot 2020-04-03 at 9 01 35 PM](https://user-images.githubusercontent.com/22124420/78416951-cd974600-75f2-11ea-863e-56a91ef11dfa.png)
+![Screen Shot 2020-04-03 at 9 02 47 PM](https://user-images.githubusercontent.com/22124420/78416952-ce2fdc80-75f2-11ea-9170-6378168c965e.png)
+![Screen Shot 2020-04-03 at 9 04 43 PM](https://user-images.githubusercontent.com/22124420/78416954-cec87300-75f2-11ea-9b0e-62bdc8d68455.png)
+![Screen Shot 2020-04-03 at 9 06 04 PM](https://user-images.githubusercontent.com/22124420/78416955-cec87300-75f2-11ea-8bf4-a17337798afc.png)
 
 ### Module2:
 
